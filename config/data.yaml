@@ -1,0 +1,14 @@
+# YOLO 数据集配置文件
+# 数据集根目录 (这里是你的 train 和 val 文件夹的父目录)
+path: C:\Users\ch\my_dataset
+
+# 训练集和验证集的图片路径 (相对于上面的 path)
+train: train/images
+val: val/images
+# test: test/images  # 如果你有独立的测试集，可以取消注释这行
+
+# 类别数量 (你有几个要检测的类别？)
+nc: 1  # 【必改】请修改为你的实际类别数，例如只有“猫”和“狗”就填2
+
+# 类别名称列表 (必须和你在LabelImg里输入的标签名完全一致)
+names: ['object']  # 【必改】请按顺序修改为你的实际类别名称
